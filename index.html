@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atithi Sutra — Supervised Kolkata Travel &amp; Stay Concierge</title>
-  <meta name="description" content="Complete travel and stay facilities in Kolkata with pre-audited partner hotels, GPS-tracked chauffeurs, and a dedicated 24/7 Trip Manager." />
+  <title>Atithi Sutra — Supervised Kolkata Travel, India Energy Week (IEW) &amp; Event Concierge</title>
+  <meta name="description" content="End-to-end travel, pre-audited stays, and GPS-tracked chauffeur logistics in Kolkata for India Energy Week (IEW) delegates, exhibitors, corporate visits, and major events." />
 
   <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -311,13 +311,42 @@
           style="background: rgba(250, 246, 240, 0.62); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%);">
     <div class="max-w-[1440px] mx-auto h-full px-3.5 sm:px-6 lg:px-8 flex items-center justify-between gap-2 sm:gap-4">
       <!-- Brand Logo -->
-      <a href="#home" data-route="home" class="flex items-center gap-2 sm:gap-3 min-w-0 group">
-        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-emeraldBrand flex items-center justify-center text-goldBrand shadow-sm group-hover:bg-emeraldHover transition-colors shrink-0">
-          <i data-lucide="compass" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+      <a href="#home" data-route="home" class="flex items-center gap-2.5 sm:gap-3 min-w-0 group">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl overflow-hidden bg-[#082624] border border-goldBrand/50 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform shrink-0">
+          <img src="./images/logo.png" alt="Atithi Sutra Logo"
+               onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='./images/logo.jpg';}else{this.style.display='none';this.nextElementSibling.classList.remove('hidden');}"
+               class="w-full h-full object-cover" />
+          <!-- Vector Emblem Fallback matching the Gold Lotus & Compass Emblem -->
+          <svg viewBox="0 0 120 120" class="hidden w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="asGoldGrad" x1="15" y1="10" x2="105" y2="110" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F1D592"/>
+                <stop offset="50%" stop-color="#CDAA6D"/>
+                <stop offset="100%" stop-color="#9A7638"/>
+              </linearGradient>
+              <linearGradient id="asTealGrad" x1="35" y1="30" x2="85" y2="85" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#289E96"/>
+                <stop offset="100%" stop-color="#0E4A47"/>
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="41" stroke="url(#asGoldGrad)" stroke-width="3"/>
+            <path d="M60 7L64 21L60 18L56 21L60 7Z" fill="url(#asGoldGrad)"/>
+            <path d="M60 113L64 99L60 102L56 99L60 113Z" fill="url(#asGoldGrad)"/>
+            <path d="M7 60L21 56L18 60L21 64L7 60Z" fill="url(#asGoldGrad)"/>
+            <path d="M113 60L99 56L102 60L99 64L113 60Z" fill="url(#asGoldGrad)"/>
+            <path d="M60 32C51 44 51 58 60 68C69 58 69 44 60 32Z" fill="url(#asTealGrad)" stroke="url(#asGoldGrad)" stroke-width="1.8"/>
+            <path d="M45 38C39 50 43 62 56 68C55 55 51 45 45 38Z" fill="url(#asTealGrad)" stroke="url(#asGoldGrad)" stroke-width="1.8"/>
+            <path d="M75 38C81 50 77 62 64 68C65 55 69 45 75 38Z" fill="url(#asTealGrad)" stroke="url(#asGoldGrad)" stroke-width="1.8"/>
+            <path d="M33 49C32 60 40 69 54 70C49 60 41 53 33 49Z" fill="url(#asTealGrad)" stroke="url(#asGoldGrad)" stroke-width="1.8"/>
+            <path d="M87 49C88 60 80 69 66 70C71 60 79 53 87 49Z" fill="url(#asTealGrad)" stroke="url(#asGoldGrad)" stroke-width="1.8"/>
+            <path d="M31 74C38 83 48 85 56 80" stroke="url(#asGoldGrad)" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M89 74C82 83 72 85 64 80" stroke="url(#asGoldGrad)" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M60 15C68 32 51 49 58 67C63 79 62 91 60 104" stroke="url(#asGoldGrad)" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
         </div>
         <div class="min-w-0">
           <span data-brand-name class="font-editorial text-xl sm:text-2xl font-bold tracking-wider text-obsidian block leading-none truncate">ATITHI SUTRA</span>
-          <span class="text-[8px] sm:text-[9px] font-bold uppercase tracking-[0.16em] sm:tracking-[0.22em] text-emeraldBrand mt-1 block truncate">Supervised Travel Concierge</span>
+          <span data-brand-tagline class="text-[8px] sm:text-[9px] font-bold uppercase tracking-[0.16em] sm:tracking-[0.22em] text-emeraldBrand mt-1 block truncate">Atithi Devo Bhava</span>
         </div>
       </a>
 
@@ -379,9 +408,29 @@
     <div id="mobileNavPanel" class="drawer-panel w-80 max-w-[85vw] h-full bg-ivory border-l border-stone-200 p-6 flex flex-col justify-between shadow-2xl">
       <div class="space-y-6">
         <div class="flex items-center justify-between pb-4 border-b border-stone-200">
-          <div>
-            <span data-brand-name class="font-editorial text-2xl font-bold tracking-wider text-obsidian block">ATITHI SUTRA</span>
-            <span class="text-[10px] font-bold uppercase tracking-widest text-goldBrand">Kolkata Concierge</span>
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl overflow-hidden bg-[#082624] border border-goldBrand/50 flex items-center justify-center shrink-0">
+              <img src="./images/logo.png" alt="Atithi Sutra Logo"
+                   onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='./images/logo.jpg';}else{this.style.display='none';this.nextElementSibling.classList.remove('hidden');}"
+                   class="w-full h-full object-cover" />
+              <svg viewBox="0 0 120 120" class="hidden w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="60" cy="60" r="41" stroke="#CDAA6D" stroke-width="3.2"/>
+                <path d="M60 7L64 21L60 18L56 21L60 7Z" fill="#CDAA6D"/>
+                <path d="M60 113L64 99L60 102L56 99L60 113Z" fill="#CDAA6D"/>
+                <path d="M7 60L21 56L18 60L21 64L7 60Z" fill="#CDAA6D"/>
+                <path d="M113 60L99 56L102 60L99 64L113 60Z" fill="#CDAA6D"/>
+                <path d="M60 32C51 44 51 58 60 68C69 58 69 44 60 32Z" fill="#1E7E78" stroke="#CDAA6D" stroke-width="2"/>
+                <path d="M45 38C39 50 43 62 56 68C55 55 51 45 45 38Z" fill="#1E7E78" stroke="#CDAA6D" stroke-width="2"/>
+                <path d="M75 38C81 50 77 62 64 68C65 55 69 45 75 38Z" fill="#1E7E78" stroke="#CDAA6D" stroke-width="2"/>
+                <path d="M31 74C38 83 48 85 56 80" stroke="#CDAA6D" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M89 74C82 83 72 85 64 80" stroke="#CDAA6D" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M60 15C68 32 51 49 58 67C63 79 62 91 60 104" stroke="#CDAA6D" stroke-width="3.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <span data-brand-name class="font-editorial text-2xl font-bold tracking-wider text-obsidian block leading-none">ATITHI SUTRA</span>
+              <span data-brand-tagline class="text-[10px] font-bold uppercase tracking-widest text-goldBrand mt-1 block">Atithi Devo Bhava</span>
+            </div>
           </div>
           <button type="button" id="closeMobileNavBtn" aria-label="Close Menu" class="p-2 rounded-xl border border-stone-200 text-obsidian hover:bg-stone-100">
             <i data-lucide="x" class="w-4 h-4"></i>
@@ -439,21 +488,26 @@
     <!-- =================================================================== -->
     <section id="page-home" class="page-view active visible">
       <!-- HERO SECTION WITH AUTOMATED KOLKATA LANDMARK SLIDER -->
-      <div class="relative min-h-[84vh] flex items-center overflow-hidden bg-obsidian">
+      <div class="relative min-h-[86vh] flex items-center overflow-hidden bg-obsidian">
         <div id="heroSlidesContainer" class="absolute inset-0"></div>
         <!-- Midnight & Ocean Scrim (Strong Contrast Over Daylight Photos) -->
         <div class="absolute inset-0 pointer-events-none"
-             style="background: linear-gradient(95deg, rgba(17, 31, 51, 0.90) 0%, rgba(17, 31, 51, 0.74) 48%, rgba(29, 59, 77, 0.42) 100%), linear-gradient(180deg, rgba(17, 31, 51, 0.35) 0%, rgba(17, 31, 51, 0.25) 60%, rgba(17, 31, 51, 0.65) 100%);"></div>
+             style="background: linear-gradient(95deg, rgba(17, 31, 51, 0.92) 0%, rgba(17, 31, 51, 0.78) 52%, rgba(29, 59, 77, 0.45) 100%), linear-gradient(180deg, rgba(17, 31, 51, 0.38) 0%, rgba(17, 31, 51, 0.25) 60%, rgba(17, 31, 51, 0.68) 100%);"></div>
 
-        <div class="relative z-10 max-w-[1360px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="relative z-10 max-w-[1360px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-22">
           <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
-            <div class="max-w-3xl space-y-6">
-              <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-obsidian/85 border border-goldBrand/50 backdrop-blur-xs shadow-md">
-                <span class="w-2 h-2 rounded-full bg-goldBrand"></span>
-                <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-ivory">Kolkata Managed Travel &bull; Corporate &amp; Private</span>
+            <div class="max-w-3xl space-y-5">
+              <!-- Special IEW & Kolkata Events Top Badge -->
+              <div class="inline-flex items-center gap-2.5 px-3.5 sm:px-4 py-1.5 rounded-full bg-obsidian/90 border border-goldBrand/65 backdrop-blur-xs shadow-lg max-w-full">
+                <span class="w-2 h-2 rounded-full bg-goldBrand animate-pulse shrink-0"></span>
+                <span class="text-[9.5px] sm:text-[11px] font-bold uppercase tracking-[0.12em] sm:tracking-[0.18em] text-goldBrand leading-snug">
+                  India Energy Week (IEW) &amp; Major Events Desk
+                  <span class="hidden sm:inline text-ivory/50 mx-1">&bull;</span>
+                  <span class="hidden sm:inline font-semibold text-ivory">Kolkata End-to-End Concierge</span>
+                </span>
               </div>
 
-              <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[64px] font-semibold text-white leading-[1.06]"
+              <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[62px] font-semibold text-white leading-[1.06]"
                   style="text-shadow: 0 4px 24px rgba(17, 31, 51, 0.65);">
                 <span class="block">Travel Kolkata</span>
                 <span class="block">Without the <span class="italic text-goldBrand">Worries</span></span>
@@ -462,12 +516,42 @@
 
               <p class="text-sm sm:text-base text-ivory leading-relaxed max-w-2xl font-normal"
                  style="text-shadow: 0 2px 14px rgba(17, 31, 51, 0.75);">
-                From thoughtfully arranged stays and seamless transportation to personalised on-ground assistance, we take care of every detail so you can focus on what matters most, visiting for any purpose <strong class="font-bold text-white">Corporate, Family, Pilgrim, Wedding &amp; Medical</strong> etc.
+                Visiting Kolkata for <strong class="font-bold text-goldBrand">India Energy Week (IEW), Summits &amp; Exhibitions</strong>—or for <strong class="font-bold text-white">Corporate, Family, Pilgrim, Wedding &amp; Medical</strong> purposes? We are your trusted end-to-end partner for pre-audited stays, GPS-tracked fleets, and dedicated on-ground supervision.
               </p>
 
-              <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <!-- IEW & Event End-to-End Highlight Strip -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-obsidian/80 border border-goldBrand/45 backdrop-blur-md shadow-xl max-w-2xl space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-goldBrand text-obsidian text-[10px] font-bold uppercase tracking-wider">Best-in-Class Event Logistics</span>
+                    <span class="text-xs sm:text-sm font-bold text-white">India Energy Week (IEW) &amp; Convention Support</span>
+                  </div>
+                  <span class="text-[11px] font-semibold text-goldLight">100% GST Corporate Billing</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[11px] sm:text-xs text-ivory/95">
+                  <div class="flex items-center gap-2 bg-white/5 px-3 py-2 rounded-xl border border-white/10">
+                    <i data-lucide="plane-landing" class="w-3.5 h-3.5 text-goldBrand shrink-0"></i>
+                    <span>CCU VIP Airport Pickups</span>
+                  </div>
+                  <div class="flex items-center gap-2 bg-white/5 px-3 py-2 rounded-xl border border-white/10">
+                    <i data-lucide="building-2" class="w-3.5 h-3.5 text-goldBrand shrink-0"></i>
+                    <span>Venue &amp; Hotel Shuttles</span>
+                  </div>
+                  <div class="flex items-center gap-2 bg-white/5 px-3 py-2 rounded-xl border border-white/10">
+                    <i data-lucide="user-check" class="w-3.5 h-3.5 text-goldBrand shrink-0"></i>
+                    <span>24/7 Delegation Marshal</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                <button type="button" id="heroIewCtaBtn"
+                   class="px-7 py-4 rounded-full bg-goldBrand text-obsidian text-xs sm:text-sm font-bold hover:bg-goldLight shadow-xl transition-all inline-flex items-center gap-2">
+                  <span>Book IEW / Event End-to-End Plan</span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </button>
                 <a href="#contact" data-route="contact"
-                   class="px-7 py-4 rounded-full bg-goldBrand text-obsidian text-xs sm:text-sm font-bold hover:bg-goldLight shadow-xl transition-all">
+                   class="px-6 py-4 rounded-full bg-obsidian/75 text-ivory border border-goldBrand/50 text-xs sm:text-sm font-bold hover:bg-obsidian transition-all">
                   Request Custom Kolkata Plan
                 </a>
               </div>
@@ -490,6 +574,7 @@
           <div>
             <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">Purpose of Visit</label>
             <select id="finderPurpose" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-stone-200 text-xs font-semibold text-obsidian">
+              <option>India Energy Week (IEW) / Event</option>
               <option>Corporate &amp; Sector V</option>
               <option>Family &amp; Heritage</option>
               <option>Pilgrim &amp; Darshan</option>
@@ -500,8 +585,8 @@
           <div>
             <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">Primary Kolkata Hub</label>
             <select id="finderHub" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-stone-200 text-xs font-semibold text-obsidian">
+              <option>Biswa Bangla Convention / Mela Prangan (IEW)</option>
               <option>Salt Lake Sector V / New Town</option>
-              <option>Biswa Bangla Convention Centre</option>
               <option>CCU Airport &amp; Rajarhat</option>
               <option>EM Bypass Hospitals</option>
               <option>Dakshineswar &amp; Central Kolkata</option>
@@ -703,7 +788,7 @@
           <form id="submitReviewForm" class="space-y-4">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <input type="text" id="revAuthorName" required placeholder="Your Full Name" class="px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-medium text-obsidian" />
-              <input type="text" id="revCityDest" required placeholder="City & Purpose (e.g. Bengaluru • Sector V)" class="px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-medium text-obsidian" />
+              <input type="text" id="revCityDest" required placeholder="City & Purpose (e.g. Bengaluru • IEW / Sector V)" class="px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-medium text-obsidian" />
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <select id="revCategory" class="px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-semibold text-obsidian">
@@ -731,12 +816,12 @@
     <section id="page-contact" class="page-view py-14 sm:py-20">
       <div class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <div class="lg:col-span-5 space-y-6">
-          <span class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldBrand">24/7 Kolkata Concierge Desk</span>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldBrand">24/7 Kolkata &amp; IEW Concierge Desk</span>
           <h1 class="font-editorial text-4xl sm:text-5xl font-semibold text-obsidian leading-tight">
             Request Your Custom Supervised Kolkata Plan
           </h1>
           <p class="text-sm text-stone-700 leading-relaxed">
-            Share your dates, preferred Kolkata hub, and group size. A senior Trip Manager will send a transparent stay + GPS fleet proposal within 30 minutes.
+            Visiting for India Energy Week (IEW), corporate summits, or family travel? Share your dates, preferred Kolkata hub, and group size—a senior Trip Manager will send a transparent stay + GPS fleet proposal within 30 minutes.
           </p>
 
           <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-editorial space-y-4 text-xs">
@@ -811,8 +896,8 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">Kolkata Area / Purpose</label>
-                <input type="text" id="leadDestination" placeholder="Salt Lake Sector V, New Town, Dakshineswar..." class="w-full px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-medium text-obsidian" />
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">Kolkata Area / Event Purpose</label>
+                <input type="text" id="leadDestination" placeholder="India Energy Week (IEW), Biswa Bangla, Sector V..." class="w-full px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-medium text-obsidian" />
               </div>
               <div>
                 <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">Travel Dates</label>
@@ -822,7 +907,7 @@
 
             <div>
               <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">Guests &amp; Stay / Fleet Requirements</label>
-              <textarea id="leadNotes" rows="3" placeholder="Number of rooms, airport pickup flight details, wheelchair assistance, or GST company name..." class="w-full px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-medium text-obsidian"></textarea>
+              <textarea id="leadNotes" rows="3" placeholder="Delegate count, number of rooms, airport pickup flight details, venue shuttle schedule, or GST company name..." class="w-full px-4 py-3 rounded-xl bg-ivory border border-stone-200 text-xs font-medium text-obsidian"></textarea>
             </div>
 
             <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -962,9 +1047,30 @@
     <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-ivory/15">
         <div class="space-y-3">
-          <span data-brand-name class="font-editorial text-3xl font-bold tracking-wider text-ivory block">ATITHI SUTRA</span>
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl overflow-hidden bg-[#082624] border border-goldBrand/55 flex items-center justify-center shrink-0 shadow-sm">
+              <img src="./images/logo.png" alt="Atithi Sutra Logo"
+                   onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='./images/logo.jpg';}else{this.style.display='none';this.nextElementSibling.classList.remove('hidden');}"
+                   class="w-full h-full object-cover" />
+              <svg viewBox="0 0 120 120" class="hidden w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="60" cy="60" r="41" stroke="#CDAA6D" stroke-width="3.2"/>
+                <path d="M60 7L64 21L60 18L56 21L60 7Z" fill="#CDAA6D"/>
+                <path d="M60 113L64 99L60 102L56 99L60 113Z" fill="#CDAA6D"/>
+                <path d="M7 60L21 56L18 60L21 64L7 60Z" fill="#CDAA6D"/>
+                <path d="M113 60L99 56L102 60L99 64L113 60Z" fill="#CDAA6D"/>
+                <path d="M60 32C51 44 51 58 60 68C69 58 69 44 60 32Z" fill="#1E7E78" stroke="#CDAA6D" stroke-width="2"/>
+                <path d="M45 38C39 50 43 62 56 68C55 55 51 45 45 38Z" fill="#1E7E78" stroke="#CDAA6D" stroke-width="2"/>
+                <path d="M75 38C81 50 77 62 64 68C65 55 69 45 75 38Z" fill="#1E7E78" stroke="#CDAA6D" stroke-width="2"/>
+                <path d="M31 74C38 83 48 85 56 80" stroke="#CDAA6D" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M89 74C82 83 72 85 64 80" stroke="#CDAA6D" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M60 15C68 32 51 49 58 67C63 79 62 91 60 104" stroke="#CDAA6D" stroke-width="3.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span data-brand-name class="font-editorial text-3xl font-bold tracking-wider text-ivory block leading-none">ATITHI SUTRA</span>
+            <span data-brand-tagline class="text-[10px] font-bold uppercase tracking-[0.22em] text-goldBrand mt-1 block">Atithi Devo Bhava</span>
+          </div>
           <p class="text-xs text-ivoryDark/85 leading-relaxed">
-            Supervised Kolkata travel, pre-audited stays, and GPS-tracked chauffeur logistics—managed end-to-end by a dedicated 24/7 Trip Manager.
+            End-to-end Kolkata travel for India Energy Week (IEW), exhibitions, pre-audited stays, and GPS-tracked chauffeur logistics—managed by a dedicated 24/7 Trip Manager.
           </p>
           <p class="text-[11px] text-goldBrand font-semibold">GSTIN: <span data-brand-gstin>19AABCV8924K1Z5</span></p>
         </div>
@@ -1014,7 +1120,47 @@
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-ivoryDark/75">
         <span>&copy; 2026 Atithi Sutra Supervised Travel Concierge. All rights reserved.</span>
-        <span>Salt Lake Sector V &bull; New Town &bull; CCU Airport Dispatch</span>
+        <a href="https://wa.me/916290960457?text=Hello%20SD%20Strategic!%20I%20saw%20the%20Atithi%20Sutra%20website%20and%20would%20like%20to%20connect."
+           target="_blank" rel="noopener noreferrer"
+           title="Chat with SD Strategic on WhatsApp (+91 62909 60457)"
+           class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-black/60 border border-purple-500/35 hover:border-goldBrand/70 hover:bg-black/80 transition-all group">
+          <span class="w-7 h-7 rounded-lg overflow-hidden bg-black flex items-center justify-center shrink-0 p-0.5">
+            <img src="./images/Untitled design (2).jpg" alt="SD Strategic Logo"
+                 onerror="if(!this.dataset.step){this.dataset.step='1';this.src='./images/Untitled design (2).png';}else if(this.dataset.step==='1'){this.dataset.step='2';this.src='./images/SD marketing LOGO PNG.jpg';}else if(this.dataset.step==='2'){this.dataset.step='3';this.src='./images/sd-strategic-logo.png';}else{this.style.display='none';this.nextElementSibling.classList.remove('hidden');}"
+                 class="w-full h-full object-contain" />
+            <!-- Clean Icon-Only SD Monogram Fallback -->
+            <svg viewBox="0 0 100 100" class="hidden w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="sdPurpleGrad" x1="10" y1="20" x2="70" y2="85" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#7C3AED"/>
+                  <stop offset="100%" stop-color="#3B0764"/>
+                </linearGradient>
+                <linearGradient id="sdDGrad" x1="50" y1="25" x2="88" y2="82" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6D28D9"/>
+                  <stop offset="100%" stop-color="#1F2937"/>
+                </linearGradient>
+                <linearGradient id="sdGoldArrow" x1="48" y1="48" x2="82" y2="20" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#D97706"/>
+                  <stop offset="100%" stop-color="#FBBF24"/>
+                </linearGradient>
+              </defs>
+              <!-- D Curve -->
+              <path d="M56 32H66C79 32 88 41 88 53C88 65 79 74 66 74H52V46" stroke="url(#sdDGrad)" stroke-width="11" stroke-linecap="butt"/>
+              <!-- S Loop + Sweeping Tracks -->
+              <path d="M58 24H31C21 24 14 30 14 39C14 48 21 53 31 53C42 53 53 47 64 38" stroke="url(#sdPurpleGrad)" stroke-width="10" stroke-linecap="butt"/>
+              <path d="M12 75C22 61 38 54 61 42" stroke="url(#sdPurpleGrad)" stroke-width="7.5" stroke-linecap="butt"/>
+              <path d="M27 75C35 64 47 56 65 44" stroke="url(#sdPurpleGrad)" stroke-width="6.5" stroke-linecap="butt"/>
+              <!-- Gold Rising Arrow -->
+              <path d="M51 45C61 41 69 35 76 26" stroke="url(#sdGoldArrow)" stroke-width="5" stroke-linecap="round"/>
+              <path d="M65 24L81 21L77 36L72 30L65 24Z" fill="url(#sdGoldArrow)"/>
+            </svg>
+          </span>
+          <span class="text-ivoryDark/90">
+            Created by <strong class="text-white group-hover:text-goldBrand transition-colors">SD Strategic</strong>
+            <span class="text-goldBrand/90 ml-1 font-semibold">(&#43;91 62909 60457)</span>
+          </span>
+        </a>
+        <span>India Energy Week (IEW) Desk &bull; Salt Lake Sector V &bull; New Town &bull; CCU Airport</span>
       </div>
     </div>
   </footer>
@@ -1089,6 +1235,89 @@
   </div>
 
   <!-- ===================================================================== -->
+  <!-- WHATSAPP APP CHOOSER MODAL (PERSONAL / BUSINESS / WEB)                -->
+  <!-- ===================================================================== -->
+  <div id="whatsappChooserBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-obsidian/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-ivory rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-stone-200">
+      <div class="px-6 py-4 bg-white border-b border-stone-200 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-[#25D366]/15 text-[#1EBE5D] flex items-center justify-center">
+            <svg viewBox="0 0 32 32" class="w-4 h-4 fill-current" aria-hidden="true">
+              <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 28.8l6.586-1.728a12.74 12.74 0 0 0 6.318 1.67h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.384h-.004a10.6 10.6 0 0 1-5.402-1.48l-.388-.23-3.908 1.026 1.044-3.81-.252-.402a10.566 10.566 0 0 1-1.622-5.646c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.518 3.114a10.562 10.562 0 0 1 3.112 7.522c0 5.864-4.772 10.638-10.634 10.638zm5.834-7.966c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.506-.16-.72.16-.212.32-.826 1.04-1.012 1.254-.186.212-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.212 2.256 3.444 5.464 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.614-.092 1.892-.774 2.16-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+            </svg>
+          </div>
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-emeraldBrand block">Choose Messaging App</span>
+            <h3 class="font-editorial text-xl font-semibold text-obsidian leading-tight">Open Atithi Sutra Chat</h3>
+          </div>
+        </div>
+        <button type="button" id="closeWhatsappChooserBtn" aria-label="Close WhatsApp Options" class="p-2 rounded-xl border border-stone-200 text-obsidian hover:bg-stone-100">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-3">
+        <p class="text-xs text-stone-600 leading-relaxed mb-1">
+          Select which WhatsApp app you want to send your message from (<strong data-brand-phone>+91 84789 70360</strong>):
+        </p>
+
+        <!-- Option 1: WhatsApp Personal -->
+        <a id="waOptionPersonal" href="#"
+           class="flex items-center justify-between p-4 rounded-2xl bg-white border border-stone-200 hover:border-[#25D366] hover:bg-emeraldLight/30 transition-all group">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-2xl bg-[#25D366] text-white flex items-center justify-center shrink-0 shadow-xs">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="text-sm font-bold text-obsidian block group-hover:text-emeraldBrand">WhatsApp (Personal)</span>
+              <span class="text-[11px] text-stone-500">Opens standard WhatsApp messenger</span>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-stone-400 group-hover:text-emeraldBrand"></i>
+        </a>
+
+        <!-- Option 2: WhatsApp Business -->
+        <a id="waOptionBusiness" href="#"
+           class="flex items-center justify-between p-4 rounded-2xl bg-white border border-stone-200 hover:border-emeraldBrand hover:bg-emeraldLight/30 transition-all group">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-2xl bg-emeraldBrand text-white flex items-center justify-center shrink-0 shadow-xs">
+              <i data-lucide="briefcase" class="w-5 h-5 text-goldBrand"></i>
+            </div>
+            <div>
+              <span class="text-sm font-bold text-obsidian block group-hover:text-emeraldBrand">WhatsApp Business</span>
+              <span class="text-[11px] text-stone-500">Opens WhatsApp Business app directly</span>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-stone-400 group-hover:text-emeraldBrand"></i>
+        </a>
+
+        <!-- Option 3: WhatsApp Web (Browser) -->
+        <a id="waOptionWeb" href="#" target="_blank" rel="noopener noreferrer"
+           class="flex items-center justify-between p-4 rounded-2xl bg-white border border-stone-200 hover:border-obsidian hover:bg-ivoryDark/60 transition-all group">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-2xl bg-obsidian text-goldBrand flex items-center justify-center shrink-0 shadow-xs">
+              <i data-lucide="globe" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="text-sm font-bold text-obsidian block">WhatsApp Web (Browser)</span>
+              <span class="text-[11px] text-stone-500">Continue in browser without switching apps</span>
+            </div>
+          </div>
+          <i data-lucide="external-link" class="w-4 h-4 text-stone-400 group-hover:text-obsidian"></i>
+        </a>
+      </div>
+
+      <div class="px-6 py-3.5 bg-white border-t border-stone-200 flex items-center justify-between text-[11px] text-stone-500">
+        <span>Number: <strong class="text-obsidian" data-brand-phone>+91 84789 70360</strong></span>
+        <button type="button" id="copyWhatsappNumberBtn" class="inline-flex items-center gap-1 font-bold text-emeraldBrand hover:underline">
+          <i data-lucide="copy" class="w-3 h-3"></i>
+          <span id="copyWhatsappNumberLabel">Copy Number</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
   <!-- LOCAL PHOTO CUSTOMIZER DRAWER                                         -->
   <!-- ===================================================================== -->
   <div id="photoCustomizerBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-obsidian/65 backdrop-blur-xs flex items-center justify-center p-4">
@@ -1147,13 +1376,14 @@
   <script>
     const SITE_CONFIG = {
       brandName: "ATITHI SUTRA",
+      brandTagline: "Atithi Devo Bhava",
       phoneDisplay: "+91 84789 70360",
       phoneRaw: "+918478970360",
       whatsappNumber: "918478970360",
       email: "concierge@atithisutra.in",
       gstin: "19AABCV8924K1Z5",
       address: "AA/74 PREMISES NO-01-0071 ACTION AREA-1, Street Number 71, BLOCK- AA, HIGI, New Town, Kolkata, West Bengal 700163",
-      defaultWhatsappGreeting: "Hello Atithi Sutra Kolkata Concierge! I'd like to plan a supervised visit to Kolkata."
+      defaultWhatsappGreeting: "Hello Atithi Sutra Kolkata Concierge! I'd like to plan a supervised visit to Kolkata (IEW / Event / Corporate)."
     };
 
     const VALID_ROUTES = ["home", "blog", "gallery", "about", "contact", "policies", "testimonials"];
@@ -1161,9 +1391,19 @@
     /* ---------------- KOLKATA ATTRACTIONS HERO SLIDER DATA ---------------- */
     const HERO_SLIDES = [
       {
+        caption: "Biswa Bangla Convention Centre • IEW Hub",
+        image: "./images/biswa-bangla-convention-centre.jpg",
+        fallback: "https://commons.wikimedia.org/wiki/Special:FilePath/Biswa_Bangla_Convention_Centre_Under_Construction_-_Major_Arterial_Road_-_Rajarhat_-_Kolkata_2017-06-21_2801.JPG?width=1600"
+      },
+      {
         caption: "Kolkata Sector 5 IT Hub",
         image: "./images/sector-5-it-hub.jpg",
         fallback: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=85"
+      },
+      {
+        caption: "Biswa Bangla Mela Prangan • Expo Venue",
+        image: "./images/biswa-bangla-mela-prangan.jpg",
+        fallback: "https://commons.wikimedia.org/wiki/Special:FilePath/Milan_Mela_Complex_Kolkata_2023_01.jpg?width=1600"
       },
       {
         caption: "Victoria Memorial",
@@ -1174,11 +1414,6 @@
         caption: "Howrah Bridge",
         image: "./images/howrah-bridge.jpg",
         fallback: "https://commons.wikimedia.org/wiki/Special:FilePath/Howrah_Bridge_at_night.jpg?width=1600"
-      },
-      {
-        caption: "Biswa Bangla Mela Prangan",
-        image: "./images/biswa-bangla-mela-prangan.jpg",
-        fallback: "https://commons.wikimedia.org/wiki/Special:FilePath/Milan_Mela_Complex_Kolkata_2023_01.jpg?width=1600"
       },
       {
         caption: "Eco Park",
@@ -1194,11 +1429,6 @@
         caption: "Biswa Bangla Gate",
         image: "./images/biswa-bangla-gate.jpg",
         fallback: "https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata_Gate_(_Biswa_Bangla_Gate).jpg?width=1600"
-      },
-      {
-        caption: "Biswa Bangla Convention Centre",
-        image: "./images/biswa-bangla-convention-centre.jpg",
-        fallback: "https://commons.wikimedia.org/wiki/Special:FilePath/Biswa_Bangla_Convention_Centre_Under_Construction_-_Major_Arterial_Road_-_Rajarhat_-_Kolkata_2017-06-21_2801.JPG?width=1600"
       },
       {
         caption: "Princep Ghat",
@@ -1227,7 +1457,7 @@
         step: "STEP 03",
         title: "24/7 On-Ground Supervision",
         badge: "Active Concierge",
-        summary: "One dedicated Trip Manager coordinates meetings, temple darshan slots, hospital visits, or banquet transfers in real time.",
+        summary: "One dedicated Trip Manager coordinates IEW & summit sessions, meetings, temple darshan slots, hospital visits, or banquet transfers in real time.",
         checkpoint: "Under 15-minute live WhatsApp & phone response."
       },
       {
@@ -1260,7 +1490,7 @@
         capacity: "Up to 4 CXO Guests + 3 Large Bags",
         badge: "Executive & CXO Protocol",
         image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80",
-        checklist: ["Dedicated Protocol Marshal", "Complimentary Refreshments & Wi-Fi", "Priority Airport & Banquet Coordination"]
+        checklist: ["Dedicated Protocol Marshal", "Complimentary Refreshments & Wi-Fi", "Priority Airport & IEW Venue Coordination"]
       },
       {
         name: "Tempo Traveller (12–16 Pax)",
@@ -1275,7 +1505,7 @@
       {
         name: "Salt Lake Sector V & New Town Business Hotels",
         capacity: "4-Star & 5-Star Partner Wing",
-        badge: "Corporate Audited",
+        badge: "Corporate & IEW Audited",
         image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
         checklist: ["100 Mbps+ Verified Workdesk Wi-Fi", "24-Hour Express Check-In/Out", "Direct GST Corporate Billing"]
       },
@@ -1417,7 +1647,7 @@
         readTime: "5 min read",
         author: "Rhea Sengupta, Head of Kolkata Operations",
         image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata_Gate_(_Biswa_Bangla_Gate).jpg?width=1200",
-        excerpt: "Why corporate executives and visiting families lose hours at reception desks—and the exact 14-point inspection our coordinators finish before your flight touches down.",
+        excerpt: "Why corporate executives, IEW delegates, and visiting families lose hours at reception desks—and the exact 14-point inspection our coordinators finish before your flight touches down.",
         content: [
           "Most travel disruptions happen in the first 90 minutes after landing: a delayed cab outside Netaji Subhas Chandra Bose International Airport, a hotel room still awaiting housekeeping, or missing GST billing details.",
           "At Atithi Sutra, every Kolkata booking triggers an automated T-Minus 3-Hour Audit. Our field coordinator checks the actual room number assigned to you—verifying air-conditioning, Wi-Fi speed, hot water pressure, and fresh linen—and pre-submits your KYC with the duty manager.",
@@ -1428,12 +1658,12 @@
         id: "blog-2",
         featured: false,
         category: "Destination Guides",
-        title: "A Corporate Traveler's Guide to Sector V, New Town & Biswa Bangla Convention Centre",
+        title: "A Corporate & IEW Traveler's Guide to Sector V, New Town & Biswa Bangla Convention Centre",
         date: "December 4, 2026",
         readTime: "4 min read",
         author: "Arjun Chatterjee, Corporate Concierge",
         image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
-        excerpt: "How to structure back-to-back client meetings across Salt Lake Sector V and Rajarhat without getting caught in peak-hour bottlenecks.",
+        excerpt: "How to structure back-to-back client meetings and India Energy Week sessions across Salt Lake Sector V and Rajarhat without getting caught in peak-hour bottlenecks.",
         content: [
           "Kolkata's eastern IT and convention corridor—spanning Salt Lake Sector V, Biswa Bangla Gate, and the Biswa Bangla Convention Centre—is just 20 to 30 minutes from CCU Airport when timed properly.",
           "We recommend staying within a 10-minute radius of your primary meeting venue and keeping a dedicated standby vehicle rather than relying on surge-priced app cabs between sessions."
@@ -1474,7 +1704,7 @@
     let TESTIMONIALS_DATA = [
       {
         name: "Siddharth Malhotra",
-        role: "VP Engineering, Bengaluru • Sector V Corporate Visit",
+        role: "VP Engineering, Bengaluru • Sector V & Convention Visit",
         category: "Corporate & Business",
         rating: 5,
         quote: "Our 6-member leadership team flew into Kolkata for back-to-back reviews in Sector V and a summit at Biswa Bangla Convention Centre. Every Crysta was on time to the minute, rooms were pre-keyed, and GST invoices arrived the same afternoon."
@@ -1519,16 +1749,16 @@
     /* ---------------- FAQ ACCORDION DATA ---------------- */
     const FAQ_ITEMS = [
       {
+        q: "How does Atithi Sutra support visitors coming for India Energy Week (IEW) or major Kolkata expos?",
+        a: "We provide complete end-to-end delegation management—including pre-audited hotels in New Town and Sector V, timed CCU Airport pickups, dedicated venue shuttles to Biswa Bangla Convention Centre & Mela Prangan, and consolidated GST corporate billing."
+      },
+      {
         q: "How is Atithi Sutra different from booking hotels and cabs on regular travel apps?",
         a: "Apps issue automated vouchers and leave you on your own if a room isn't ready or a driver cancels. Atithi Sutra assigns a named Trip Manager who physically audits your room 3 hours before check-in, tracks your background-verified chauffeur via live GPS, and provides 24/7 human support."
       },
       {
         q: "Do you provide official GST invoices for corporate bookings in Kolkata?",
         a: "Yes. Every corporate booking includes a consolidated, audit-ready GST tax invoice covering accommodation, GPS-tracked executive fleet, and airport transfers."
-      },
-      {
-        q: "Can you customize stays near Salt Lake Sector V, New Town, or EM Bypass hospitals?",
-        a: "Absolutely. We maintain audited partner wings across Sector V, Biswa Bangla Convention Centre, Rajarhat, and EM Bypass—including step-free serviced apartments for senior citizens and medical travelers."
       },
       {
         q: "What happens if our flight to Kolkata (CCU) is delayed?",
@@ -1845,8 +2075,44 @@
       return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${text}`;
     }
 
+    function openWhatsappChooser(customMessage) {
+      const msg = customMessage || SITE_CONFIG.defaultWhatsappGreeting;
+      const encodedText = encodeURIComponent(msg);
+      const phone = SITE_CONFIG.whatsappNumber;
+      const isAndroid = /Android/i.test(navigator.userAgent);
+
+      const personalBtn = document.getElementById("waOptionPersonal");
+      const businessBtn = document.getElementById("waOptionBusiness");
+      const webBtn = document.getElementById("waOptionWeb");
+      const backdrop = document.getElementById("whatsappChooserBackdrop");
+
+      if (personalBtn) {
+        personalBtn.href = isAndroid
+          ? `intent://send?phone=${phone}&text=${encodedText}#Intent;scheme=whatsapp;package=com.whatsapp;end`
+          : `whatsapp://send?phone=${phone}&text=${encodedText}`;
+      }
+      if (businessBtn) {
+        businessBtn.href = isAndroid
+          ? `intent://send?phone=${phone}&text=${encodedText}#Intent;scheme=whatsapp;package=com.whatsapp.w4b;end`
+          : `https://api.whatsapp.com/send?phone=${phone}&text=${encodedText}`;
+      }
+      if (webBtn) {
+        webBtn.href = `https://web.whatsapp.com/send?phone=${phone}&text=${encodedText}`;
+      }
+
+      if (backdrop) {
+        backdrop.classList.add("open");
+        if (window.lucide && window.lucide.createIcons) {
+          window.lucide.createIcons();
+        }
+      } else {
+        window.open(buildWhatsappUrl(msg), "_blank", "noopener,noreferrer");
+      }
+    }
+
     function applySiteConfig() {
       document.querySelectorAll("[data-brand-name]").forEach(el => { el.textContent = SITE_CONFIG.brandName; });
+      document.querySelectorAll("[data-brand-tagline]").forEach(el => { el.textContent = SITE_CONFIG.brandTagline; });
       document.querySelectorAll("[data-brand-phone]").forEach(el => { el.textContent = SITE_CONFIG.phoneDisplay; });
       document.querySelectorAll("[data-brand-email]").forEach(el => { el.textContent = SITE_CONFIG.email; });
       document.querySelectorAll("[data-brand-gstin]").forEach(el => { el.textContent = SITE_CONFIG.gstin; });
@@ -1855,7 +2121,14 @@
       const waUrl = buildWhatsappUrl(SITE_CONFIG.defaultWhatsappGreeting);
       ["headerWhatsappBtn", "mobileDrawerWhatsapp", "homeBannerWhatsappBtn", "contactPageWhatsappDirect", "footerWhatsappBtn", "stickyMobileWhatsapp"].forEach(id => {
         const el = document.getElementById(id);
-        if (el) el.href = waUrl;
+        if (el) {
+          el.href = waUrl;
+          el.dataset.waMessage = SITE_CONFIG.defaultWhatsappGreeting;
+          el.addEventListener("click", (e) => {
+            e.preventDefault();
+            openWhatsappChooser(el.dataset.waMessage || SITE_CONFIG.defaultWhatsappGreeting);
+          });
+        }
       });
       ["contactPageCallLink", "footerCallBtn", "stickyMobileCall"].forEach(id => {
         const el = document.getElementById(id);
@@ -2202,6 +2475,14 @@
         if (e.target.id === "mobileNavBackdrop") closeMobileDrawer();
       });
 
+      document.getElementById("heroIewCtaBtn")?.addEventListener("click", () => {
+        prefillAndGoToQuote(
+          "India Energy Week (IEW) / Event End-to-End Package",
+          "",
+          "End-to-End Delegation Support: Pre-Audited Stay + CCU Airport VIP Transfer + Venue Shuttle"
+        );
+      });
+
       document.getElementById("quickTripFinderForm")?.addEventListener("submit", (e) => {
         e.preventDefault();
         const purpose = document.getElementById("finderPurpose")?.value || "Kolkata Visit";
@@ -2391,7 +2672,14 @@
         document.getElementById("confirmRefId").textContent = refId;
         document.getElementById("confirmDestSummary").textContent = dest;
         document.getElementById("confirmPhoneSummary").textContent = phone;
-        document.getElementById("confirmWhatsappLink").href = buildWhatsappUrl(waMsg);
+        const confirmWaBtn = document.getElementById("confirmWhatsappLink");
+        if (confirmWaBtn) {
+          confirmWaBtn.href = buildWhatsappUrl(waMsg);
+          confirmWaBtn.onclick = (ev) => {
+            ev.preventDefault();
+            openWhatsappChooser(waMsg);
+          };
+        }
 
         document.getElementById("leadCaptureForm").classList.add("hidden");
         document.getElementById("leadConfirmationState").classList.remove("hidden");
@@ -2403,7 +2691,31 @@
         const dates = document.getElementById("leadDates")?.value.trim() || "Flexible";
         const notes = document.getElementById("leadNotes")?.value.trim() || "";
         const msg = `Hello Atithi Sutra Concierge! I'd like a quote:\nName: ${name}\nDestination: ${dest}\nDates: ${dates}\nNotes: ${notes}`;
-        window.open(buildWhatsappUrl(msg), "_blank", "noopener,noreferrer");
+        openWhatsappChooser(msg);
+      });
+
+      const closeWaChooser = () => document.getElementById("whatsappChooserBackdrop")?.classList.remove("open");
+      document.getElementById("closeWhatsappChooserBtn")?.addEventListener("click", closeWaChooser);
+      document.getElementById("whatsappChooserBackdrop")?.addEventListener("click", (e) => {
+        if (e.target.id === "whatsappChooserBackdrop") closeWaChooser();
+      });
+      ["waOptionPersonal", "waOptionBusiness", "waOptionWeb"].forEach(id => {
+        document.getElementById(id)?.addEventListener("click", () => {
+          setTimeout(closeWaChooser, 250);
+        });
+      });
+      document.getElementById("copyWhatsappNumberBtn")?.addEventListener("click", () => {
+        const tempInput = document.createElement("input");
+        tempInput.value = SITE_CONFIG.phoneDisplay;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+        const label = document.getElementById("copyWhatsappNumberLabel");
+        if (label) {
+          label.textContent = "Copied!";
+          setTimeout(() => { label.textContent = "Copy Number"; }, 2000);
+        }
       });
 
       document.getElementById("resetLeadFormBtn")?.addEventListener("click", () => {
